@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <!-- Brand colors and typography declarations -->
+    <style>
+      .bg-clean { fill: #ffffff; }
+      .brand-primary { fill: #1E88D6; } /* Crisp Clean Water Blue */
+      .brand-accent { fill: #FFC72C; }  /* Golden Sparkle Shine */
+      .text-dark { fill: #1a2530; }     /* Deep Premium Slate */
+      .text-muted { fill: #64748b; }    /* Elegant Gray Subtext */
+      
+      .font-title { font-family: 'Poppins', 'Segoe UI', sans-serif; font-size: 56px; font-weight: 800; text-anchor: middle; letter-spacing: -0.01em; }
+      .font-subtitle { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 20px; font-weight: 600; text-anchor: middle; letter-spacing: 0.3em; }
+    </style>
+    
+    <!-- Smooth drop-shadow for the logo badge -->
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1E88D6" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="100%" height="100%" class="bg-clean" />
+
+  <!-- LOGO MARK (The Sparkling Drop & Home) -->
+  <g transform="translate(400, 310)" filter="url(#soft-shadow)">
+    <!-- Main Outer Fluid Drop Matrix -->
+    <path d="M 0,-140 C 90,-40 130,40 130,100 C 130,170 70,230 0,230 C -70,230 -130,170 -130,100 C -130,40 -90,-40 0,-140 Z" class="brand-primary" opacity="0.08" />
+    <path d="M 0,-110 C 75,-25 110,45 110,95 C 110,155 60,205 0,205 C -60,205 -110,155 -110,95 C -110,45 -75,-25 0,-110 Z" class="brand-primary" opacity="0.15" />
+    
+    <!-- Core Roof & Chimney Architecture -->
+    <path d="M -70,40 L 0,-30 L 70,40 L 50,40 L 50,110 L -50,110 L -50,40 Z" fill="none" stroke="#1E88D6" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 32,-2 L 32,-22 L 48,-22 L 48,14" fill="none" stroke="#1E88D6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Pure Polish Window Sparkles -->
+    <path d="M -15,45 L -5,55 L -15,65 L -25,55 Z" class="brand-accent" />
+    <path d="M 15,45 L 25,55 L 15,65 L 5,55 Z" class="brand-accent" />
+    <path d="M -15,75 L -5,85 L -15,95 L -25,85 Z" class="brand-accent" />
+    <path d="M 15,75 L 25,85 L 15,95 L 5,85 Z" class="brand-accent" />
+
+    <!-- Magic Glint Vectors (Top Right & Left External Sparkles) -->
+    <!-- Large Accent Glint -->
+    <path d="M 100,-60 Q 100,-20 140,-20 Q 100,-20 100,20 Q 100,-20 60,-20 Q 100,-20 100,-60 Z" class="brand-accent" />
+    <!-- Small Companion Glint -->
+    <path d="M -100,-90 Q -100,-70 -80,-70 Q -100,-70 -100,-50 Q -100,-70 -120,-70 Q -100,-70 -100,-90 Z" class="brand-accent" opacity="0.7" />
+  </g>
+
+  <!-- TYPOGRAPHY LAYER -->
+  <!-- Main Title Stack -->
+  <text x="400" y="605" class="text-dark font-title">CLEAN HOME</text>
+  
+  <!-- Subtle Script/Accent Font Replacement Structure -->
+  <text x="400" y="665" class="brand-primary font-title" font-size="44px" font-style="italic" font-weight="600">by Shakira</text>
+  
+  <!-- Official Quality Sub-Badge -->
+  <text x="406" y="725" class="text-muted font-subtitle">YOUR OFFICIAL CLEANING PARTNER</text>
+
+  <!-- Geometric Separator Lines -->
+  <line x1="220" y1="695" x2="340" y2="695" stroke="#1E88D6" stroke-width="2" opacity="0.4" />
+  <circle cx="400" cy="695" r="4" class="brand-accent" />
+  <line x1="460" y1="695" x2="580" y2="695" stroke="#1E88D6" stroke-width="2" opacity="0.4" />
+</svg>
